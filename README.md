@@ -1,28 +1,8 @@
-# T3 Code
+# Fecode Docs
 
-T3 Code is a minimal web GUI for coding agents. Currently Codex-first, with Claude Code support coming soon.
+This repo now has two documentation areas:
 
-## How to use
+- Imported boilerplate docs: [`docs/README.md`](docs/README.md)
+- Fecode-specific docs: [`docs-fedevs/README.md`](docs-fedevs/README.md)
 
-> [!WARNING]
-> You need to have [Codex CLI](https://github.com/openai/codex) installed and authorized for T3 Code to work.
-
-```bash
-npx t3
-```
-
-You can also just install the desktop app. It's cooler.
-
-Install the [desktop app from the Releases page](https://github.com/pingdotgg/t3code/releases)
-
-## Some notes
-
-We are very very early in this project. Expect bugs.
-
-We are not accepting contributions yet.
-
-## If you REALLY want to contribute still.... read this first
-
-Read [CONTRIBUTING.md](./CONTRIBUTING.md) before opening an issue or PR.
-
-Need support? Join the [Discord](https://discord.gg/jn4EGJjrvv).
+`AGENTS.md` remains at the repo root so coding agents can still discover it automatically.
